@@ -1,6 +1,6 @@
 cask "gg" do
-  version "0.8.2"
-  sha256 "eca96a889978c91cb782e12050d3348b2377242b03531a18501c9f1c73b7f3f3"
+  version "0.8.3"
+  sha256 "c1088057be9761eff2e06cee3583a7b54a01ff2042848eabe5eeec80f2f05256"
 
   url "https://github.com/KhanShaheb34/gg/releases/download/v#{version}/gg-macos-universal.dmg"
   name "gg"
